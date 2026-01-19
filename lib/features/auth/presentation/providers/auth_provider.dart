@@ -19,7 +19,7 @@ class AuthProvider extends ChangeNotifier {
   bool get isLoading => _isLoading;
   String? get error => _error;
 
-  // Clear error manually if needed
+  
   void clearError() {
     _error = null;
     notifyListeners();

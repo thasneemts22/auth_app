@@ -96,7 +96,7 @@ class _LoginPageState extends State<LoginPage> {
                         alignment: Alignment.centerRight,
                         child: TextButton(
                           onPressed: () {
-                            // Forgot password logic (mock)
+            
                           },
                           child: const Text('Forgot Password?'),
                         ),
