@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "969512588934",
+    "project_id": "technicaltaskapp",
+    "storage_bucket": "technicaltaskapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:969512588934:android:c889f17fdd17a981bb2307",
+        "android_client_info": {
+          "package_name": "com.example.technicaltaskapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC3HMY2ppTLRUip7wxW-KpsRSKvd5Eup9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
