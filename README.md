@@ -1,16 +1,21 @@
-# technical_task_app
+# Auth App
 
-A new Flutter project.
+A simple Flutter authentication app built as part of a technical task.
 
-## Getting Started
+## Features
+- Login with email and password
+- Register with email and password
+- Firebase Authentication (Email/Password)
+- Input field validation
+- Error messages for invalid email or password
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Firebase Authentication
+- Provider
 
-A few resources to get you started if this is your first Flutter project:
+## Screens
+- Login Screen
+- Register Screen
+- Home Screen
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
