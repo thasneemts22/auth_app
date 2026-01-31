@@ -1,6 +1,6 @@
 # Auth App
 
-A simple Flutter authentication app built as part of a technical task.
+A simple Flutter authentication application demonstrating user login and registration functionality.
 
 ## Features
 - Login with email and password
